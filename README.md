@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 600px)" srcset="ui/hero-mobile.svg"><img src="ui/hero.svg" width="100%" alt="Muhammad Ahsan, senior full-stack engineer and team lead. I build SaaS products, AI agents and mobile apps for clients. 500K+ email checks a month, 10+ developers led, 20+ clients, 5 years of experience."></picture>
+<picture><source media="(max-width: 600px)" srcset="ui/hero-mobile.svg"><img src="ui/hero.svg" width="100%" alt="Muhammad Ahsan, senior full-stack engineer and team lead. I build SaaS products, AI agents and mobile apps for clients. 40+ projects delivered, 10+ developers led, 20+ clients, 5 years of experience."></picture>
 
 <p align="center">
 <a href="https://www.upwork.com/freelancers/~01337421f4e33c9b38"><img src="ui/upwork.svg" width="49%" alt="Hire me on Upwork"></a>
