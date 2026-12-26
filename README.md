@@ -2,7 +2,6 @@
 
 <p align="center">
 <a href="https://www.upwork.com/freelancers/~01337421f4e33c9b38"><img src="ui/upwork.svg" width="49%" alt="Hire me on Upwork"></a>
-<a href="https://www.linkedin.com/in/ahsandev404/"><img src="ui/linkedin.svg" width="49%" alt="Connect with me on LinkedIn"></a>
 </p>
 
 <br>
