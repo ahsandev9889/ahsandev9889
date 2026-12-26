@@ -9,6 +9,8 @@
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="ui/h-work-dark.svg"><img src="ui/h-work-light.svg" height="38" alt="Selected work"></picture></h3>
 
+<a href="https://www.upwork.com/freelancers/~01337421f4e33c9b38"><picture><source media="(max-width: 600px)" srcset="ui/riayah-mobile.webp"><img src="ui/riayah.webp" width="100%" alt="Riayah Plus, a care platform in Qatar for families and care providers. Care plans, home visits, telehealth and family messaging, in Arabic and English. React, Node.js, Express, PostgreSQL and Claude API."></picture></a>
+
 <a href="https://www.upwork.com/freelancers/~01337421f4e33c9b38"><picture><source media="(max-width: 600px)" srcset="ui/kaido-mobile.webp"><img src="ui/kaido.webp" width="100%" alt="Kaido, an AI sales assistant for online stores. It finds products, answers questions and looks up orders. React, MongoDB, OpenAI and Stripe."></picture></a>
 
 <a href="https://www.upwork.com/freelancers/~01337421f4e33c9b38"><picture><source media="(max-width: 600px)" srcset="ui/ordibl-mobile.webp"><img src="ui/ordibl.webp" width="100%" alt="Ordibl.ai, AI voice agents for business calls. They answer calls, book appointments and show every call on one dashboard. Next.js, Node.js and OpenAI."></picture></a>
